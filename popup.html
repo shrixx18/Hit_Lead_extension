@@ -7,7 +7,41 @@
     #status { font-size: 18px; font-weight: bold; padding: 10px; }
     .present { color: red; }
     .new { color: green; }
+  </style><!DOCTYPE html>
+<html>
+<head>
+  <title>Company Tracker</title>
+  <style>
+    body { width: 250px; font-family: sans-serif; text-align: center; }
+    #status { font-size: 18px; font-weight: bold; padding: 10px; }
+    .present { color: red; }
+    .new { color: green; }
+    button { padding: 8px 12px; margin-top: 10px; cursor: pointer; }
+    #actions { margin-top: 15px; border-top: 1px solid #ccc; padding-top: 10px; }
+    textarea { width: 95%; height: 100px; margin-top: 5px; }
   </style>
+</head>
+<body>
+  <h3>Company Status</h3>
+  <div id="status">Checking...</div>
+  <div id="companyNameDisplay"></div>
+
+  <button id="contactedBtn" style="display:none;">Mark as Contacted</button>
+
+  <div id="actions">
+    <h4>Manage List</h4>
+    <button id="importBtn">Import from JSON</button>
+    <button id="exportBtn">Export to JSON</button>
+    <div id="importSection" style="display:none;">
+      <p>Paste your JSON array here:</p>
+      <textarea id="importData"></textarea>
+      <button id="saveImportBtn">Save List</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
 </head>
 <body>
   <h3>Company Status</h3>
